@@ -13,7 +13,7 @@
 ----
 
 ###Meeting 27th January 2017:
-David run a demo with progress and we discussed the data in the spreadsheet sent by Emmanuel with results that didn't match those obtained from the GFR formula in the paper.
+David run a demo to show progress and we discussed the data in the spreadsheet sent by Emmanuel with results that didn't match those obtained from the GFR formula in the paper.
 
 Also Emmanuel requested some changes in the layout of the site:
 * Gender should be a dropdown with Male/Female
