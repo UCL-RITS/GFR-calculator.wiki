@@ -1,2 +1,2 @@
-* [[Meeting mid-progress]] 24-01-2017
-* [[Final meeting]] 31-01-2017
+* [[Meeting mid-progress]] 27-01-2017
+* [[Final meeting]] XX-02-2017
