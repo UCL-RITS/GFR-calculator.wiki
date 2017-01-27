@@ -1,12 +1,35 @@
-Agenda:
- * Progress review
- * Styling review
- * ...
+###Agenda 27th January 2017:
+ * Progress catch up
+   * Demo
+ * Discuss next steps
+   * Input validation
+   * Disclaimer + intro text
+   * Logo from RFH
+   * Any changes to layout?
+ * Formula details
+   * Female/Male factor
+   * Unit conversion
 
-Questions for Emmanuel:
- * Web Form:
-    * What different options should we display to pick up level of ascites?
-    * Different possible units for creatinine, sodium and urea. 
-    * What are default/normal levels?
-    * US vs non-US formula
-    * What's the decimal precision we want to show in the result? What are the one allowed for the inputs?
+----
+
+David run a demo with progress and we discussed the data in the spreadsheet sent by Emmanuel with results that didn't match those obtained from the GFR formula in the paper.
+
+Also Emmanuel requested some changes in the layout of the site:
+* Gender should be a dropdown with Male/Female
+* Ascites should be a dropdown with Yes/No and be phrased as Moderate/Severe
+* Title should be "Royal Free Hospital Cirrhosis GFR Calculator
+* Move from choosing units per substance to choosing unit system on a switch/toggle button
+* Decimals positions should be up to 3 in the result and up to 1 in the input values, except for Sodium and Age
+* Validation of inputs:
+  * Age from 18 to 100
+  * Sodium from 110 to 160
+  * Rest of values with no boundaries
+* Google Analytics would be nice
+
+
+
+Emmanuel agreed to:
+* Send some information about the formula to write as introduction, and some disclaimer information to place below the calculator.
+* Come back to us about the female/male factor values we should be using in the formula.
+
+
