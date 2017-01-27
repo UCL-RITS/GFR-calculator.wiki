@@ -32,4 +32,5 @@ Emmanuel agreed to:
 * Send some information about the formula to write as introduction, and some disclaimer information to place below the calculator.
 * Come back to us about the female/male factor values we should be using in the formula.
 
+We'll publish the website in a testing location for Emmanuel to play with and show colleagues, but it won't be published in the final location until the end of the collaboration.
 
