@@ -1,4 +1,4 @@
-###Agenda 27th January 2017:
+###Agenda:
  * Progress catch up
    * Demo
  * Discuss next steps
@@ -12,6 +12,7 @@
 
 ----
 
+###Meeting 27th January 2017:
 David run a demo with progress and we discussed the data in the spreadsheet sent by Emmanuel with results that didn't match those obtained from the GFR formula in the paper.
 
 Also Emmanuel requested some changes in the layout of the site:
@@ -33,4 +34,3 @@ Emmanuel agreed to:
 * Come back to us about the female/male factor values we should be using in the formula.
 
 We'll publish the website in a testing location for Emmanuel to play with and show colleagues, but it won't be published in the final location until the end of the collaboration.
-
